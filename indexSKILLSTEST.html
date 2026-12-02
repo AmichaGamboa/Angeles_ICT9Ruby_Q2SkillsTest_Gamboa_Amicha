@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Enroll Now</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <style>
+        body {
+            background-image: url('https://squarespace-cdn.com');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-container {
+            max-width: 820px;
+            background-color: rgba(255, 255, 255, 0.80);
+            border-radius: 10px;
+            padding: 30px;
+        }
+
+        .title-header {
+            color: white;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            font-size: 12px;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="https://squarespace-cdn.com" alt="Logo" width="30" height="30" class="rounded-circle bg-white p-1 me-2">
+                Enroll Now
+            </a>
+            <form class="d-flex">
+                <input class="form-control form-control-sm me-2" type="text" placeholder="Search">
+                <button class="btn btn-primary btn-sm" type="button">Search</button>
+            </form>
+        </div>
+    </nav>
+
+    <div class="container text-center mt-4 title-header">
+        <h2>
+            <img src="https://squarespace-cdn.com" alt="OBMC Logo" width="45" height="45" class="rounded-circle bg-white p-1 me-2">
+            OBMC Student Enrollment Form
+        </h2>
+        <p>Fill out the form below to enroll for the upcoming school year.</p>
+    </div>
+
+    <div class="container form-container shadow mt-3 mb-5">
+        <form>
+            
+            <h5>Student Information</h5>
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label">First Name</label>
+                    <input type="text" class="form-control" placeholder="First Name">
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Last Name</label>
+                    <input type="text" class="form-control" placeholder="Last Name">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-4">
+                    <label class="form-label">Birth Date</label>
+                    <input type="date" class="form-control">
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Gender</label>
+                    <select class="form-select">
+                        <option selected>Select...</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                </div>
+                <div class="col-md-4">
+                    <label class="form-label">Grade Level</label>
+                    <select class="form-select">
+                        <option selected>Select...</option>
+                        <option>Casa</option>
+                        <option>Primary</option>
+                        <option>Intermediate</option>
+                        <option>Junior High School</option>
+                        <option>Senior High School</option>
+                    </select>
+                </div>
+            </div>
+
+            
+            <h5 class="mt-4">Contact Details</h5>
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control" placeholder="student@example.com">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Contact Number</label>
+                <input type="text" class="form-control" placeholder="0912-345-6789">
+            </div>
+
+            
+            <h5 class="mt-4">Other Information</h5>
+            <div class="mb-3">
+                <label class="form-label">Mode of Learning</label>
+                <div class="form-check">
+                    <input type="radio" class="form-check-input" id="online" name="mode">
+                    <label class="form-check-label" for="online">Online</label>
+                </div>
+                <div class="form-check">
+                    <input type="radio" class="form-check-input" id="f2f" name="mode">
+                    <label class="form-check-label" for="f2f">Face-to-Face</label>
+                </div>
+            </div>
+
+            <div class="form-check mb-4">
+                <input type="checkbox" class="form-check-input" id="confirm">
+                <label class="form-check-label" for="confirm">
+                    I confirm that the information provided is true and complete.
+                </label>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn btn-primary">Submit Enrollment</button>
+            </div>
+        </form>
+    </div>
+
+ 
+    <footer class="text-center">
+        <p class="mb-0">&copy; 2026 Student Enrollment Page | Amicha Victoria Gamboa | 9-Ruby</p>
+    </footer>
+
+    <script src="https://jsdelivr.net"></script>
+</body>
+</html>
